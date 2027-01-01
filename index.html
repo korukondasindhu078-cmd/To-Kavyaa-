@@ -77,6 +77,22 @@ figure:before{content:"";position:absolute;width:86px;height:24px;background:#ed
 .c{position:fixed;top:-12px;width:8px;height:12px;z-index:8;pointer-events:none;animation:fall 3.5s linear forwards}
 @keyframes fall{to{transform:translateY(106vh) rotate(700deg);opacity:.2}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
+#memories{padding:20px 22px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#memories .slide{display:none}#memories .slide.cur{display:block}
+#memories figure{width:fit-content;max-width:94%;margin:16px auto}
+#memories figure img{width:auto;max-width:100%;max-height:60vh;max-height:60svh;margin:auto}
+#memories figcaption{width:0;min-width:100%}
+#memories h2,#memories p.slide{font-size:2.3rem;line-height:1.3;margin:0}
+#memories .next:not(.on){display:none}
+#quiet,#end{min-height:0;padding:20px 22px}#quiet{background:none}
+#wishes{padding-block:20px}#wishes p{margin:.7em 0}#wishes p:first-child{margin-bottom:.8em}#end .big{margin-top:.6em}
+.ch .next{margin-top:18px}.ch{padding-block:10px calc(18px + env(safe-area-inset-bottom))}#intro{padding:24px}
+.from{margin:6px 16px 10px;font-size:1.7rem}
+.letter{line-height:1.4;padding:16px 16px;margin-inline:10px}.letter p{margin-bottom:.5em}
+@media(min-width:620px){.letter{margin-inline:auto}}
+#both{margin:0 auto}
+#cake{min-height:0;padding-block:8px}#slice.show{max-height:17vh;width:auto;margin-top:8px}#wish{min-height:0;margin-top:8px}#hint{margin-top:6px}
+.c{top:-16px}
 </style>
 </head>
 <body>
@@ -139,12 +155,23 @@ figure:before{content:"";position:absolute;width:86px;height:24px;background:#ed
 
 <div class="ch" hidden>
 <section id="quiet"><p class="r">And before this little birthday surprise comes to an end...</p><p class="r">We both wanted to tell you a few things. So here's a little something from each of us. ❤️</p></section>
+<button type="button" class="next">Open your letters 💌</button>
+</div>
 
+<div class="ch" hidden>
 <h3 class="r from">A little something from Sindhu ❤️</h3>
 <article class="letter r" id="sindhu"><p>Happiest Birthday, Kavyaaa! ❤️🎂🫂</p><p>First of all, Happiest Birthday Kavyaaa! ❤️🥳</p><p>Ee year neeku chala manchi things jaragaali, nuvvu anukunnavi anni avvaali, and nuvvu eppati nundo wait chesthunna things anni nee life lo jaragaali ani korukuntunna. Chala happy ga undali, healthy ga undali, and life lo inka chala manchi moments experience cheyyali. 🫶🏻✨</p><p>And honestly, nee patience ki nenu konnisarlu shock avuthunta. 😂 Nuvvu konni situations lo entha patience ga untavo chusthe, nenu aithe assalu ala undalenu anipisthundi. But okati gurthupettuko, andari gurinchi alochinche mundu nee gurinchi kuda alochinchuko. Nee happiness kosam nuvvu compromise avvaku. Evaru em anukunna, nee value nuvvu eppudu marchipoku. ❤️</p><p>Also, ippudu nuvvu finally happy ga undadam, neeku nachinattu things jaragadam chusthunte naku chala happy ga undi. Nuvvu happy ga unte chalu, naku kuda happy ga anipisthundi. Ilane undali meeriddaru, inka chala happy moments share chesukovali. 🥹❤️</p><p>Life lo anni manam anukunnattu jaragavu kada. Konni rojulu baaguntayi, konni rojulu assalu baagovu. But alanti days vachinappudu nee meeda nuvvu confidence lose avvaku. Oka bad day valla nee gurinchi nuvvu takkuva ga anukoku. Evaru em cheppina nee worth ento neeku teliyali. So please, eppudu ninnu nuvvu takkuva chesukoku. 🌷</p><p>And mana gurinchi cheppalante, first year lo manam ela ee trio ayyamo ippatiki naaku teliyadu. 😂 But honestly, ala jariginduku I'm really glad. Random college days, mana silly filters, enni pictures teesukunnamo, unnecessary ga navvukovadam, weird moments... asalu enni unnayo! 😂❤️ Ivanni gurthochinappudalla automatic ga smile vasthundi.</p><p>Inka chala unnayi manaki. So ippude emotional aipoyi goodbye cheppese plans em vaddu. 😂 Inka chala stupid pictures teeyali, okarikokaram irritate chesukovali, kalisi navvukovali and obviously inka chala memories create chesukovali.</p><p>Ee year neeku anni manchi things jaragaali ani genuinely korukuntunna. Nee plans anni workout avvali, nuvvu anukunnavi achieve cheyyali, and eppudu ilane happy ga navvuthu undali. Take care of yourself too, okay? ❤️</p><p>Have the best birthday Kavyaaa! Eeroju full enjoy cheyyi and don't forget how special you are to us. 🎀🥹</p><p>Lots and lots of loveee! 🫶🏻❤️</p></article>
+<button type="button" class="next">Now, Prasanna’s letter 💌</button>
+</div>
+
+<div class="ch" hidden>
 <h3 class="r from">And now, a little something from Prasanna ❤️</h3>
 <article class="letter r" id="prasanna"><p>Happy Birthday Kavyaaa! ❤️🎂🫂</p><p>May your life be filled with many more beautiful chapters. May everything you wish for come true, and may all your hard work bring you the best results. I hope life surprises you with endless happiness, beautiful moments and wonderful memories. You deserve all the good things in life! 🥹❤️✨🧿</p><p>Engineering lo oka beautiful part entante meeriddaru naaku dorakadam. Appude 3 years aipoyaya anipistundi. Inka one year undi ante ne bayam vestundi. Aa tarvatha evaru ekkada untamo teliyadu. 🥺❤️‍🩹</p><p>Mana madhya enni differences vachina, enni misunderstandings vachina ventane matladukoni solve chesukoni malli normal aipoyam. Eppatiki ilane undali. Em ayina sare mana madhya ekkuva rojulu misunderstandings undakudadhu. Edaina unte appude matladukoni solve chesukundham. ❤️🫂</p><p>Ee 4 years ani kakunda, tarvatha kuda mana bond ilane continue avvali ani korukuntunna. ♾️🧿</p><p>Life lo chala face chesav, chala badha kuda paddav. Kani ippudu nee life motham change avvadam chusi I'm genuinely happy. Inka mundu kuda nee life lo ilanti happy days enno ravali. 🥹❤️</p><p>Manam kalisi spend chesina moments, create chesina memories anni eppatiki special ga untayi. Future lo entha busy ayina, entha dooram unna mana friendship lo matram aa closeness eppatiki change avvakudadhu. Eppatilage anni share chesukuntu, okariki okaram support ga undali. 🫶🏻❤️</p><p>Konni relationships ela start avutayo manaki teliyadu, kani avi mana life lo entha important aipothayo kuda manam expect cheyalem. 🥺💗</p><p>Ee 3 years lo enno memories, enno fights, enno navvulu, enno silly moments... ivanni taluchukunte teliyakundane smile vastundi. Nenu konni vishayallo chala emotional aipothanu, mee iddari vishayamlo kuda anthe. Konchem ignore chesinattu anipinchina edchestanu, control chesukolenu. 🥹</p><p>Meeriddaru first day nundi ippati varaku nannu chusukunna vidhanam, chupinchina care chala special. Aa vishayamlo matram nenu chala lucky anipistundi. Meeriddaru naaku dorakadam nijanga one of the best things in my engineering life. ❤️‍🩹🫂🧿</p><p>Aa one year tarvatha manam ekkada untamo, entha busy aipothamo teliyadu. Kani okati matram korukuntunna, mana lives change aina mana madhya unna bond matram change avvakudadhu. ♾️❤️</p><p>Inka chala memories create chesukovali, chala enjoy cheyyali. Enni years ayina mana friendship lo ee craziness, care matram taggakudadhu. 🤭🫶🏻💗</p><p>Once again, Happy Birthday Bangarammm! 🎂❤️
 Love you! 🫂🥹✨🧿</p></article>
+<button type="button" class="next">There’s a little more ✨</button>
+</div>
+
+<div class="ch" hidden>
 <p class="r" id="both">Different ways of saying it, but the same feeling — we're really glad we have you. ❤️</p>
 <button type="button" class="next">One last wish ✨</button>
 </div>
@@ -171,10 +198,15 @@ let now_=0,busy=false;
 const fade=(el,from,to,ms)=>el.animate([from,to],{duration:matchMedia('(prefers-reduced-motion:reduce)').matches?1:ms,easing:'ease',fill:'both'});
 async function turn(){if(busy)return;busy=true;const a=ch[now_],b=ch[now_+1];
 const out=fade(a,{opacity:1,transform:'none'},{opacity:0,transform:'translateY(-16px)'},500);await out.finished;
-a.hidden=true;out.cancel();b.hidden=false;now_++;q=0;scrollTo(0,0);b.tabIndex=-1;b.focus({preventScroll:true});
+a.hidden=true;out.cancel();b.hidden=false;now_++;q=0;scrollTo(0,0);b.tabIndex=-1;b.focus({preventScroll:true});fit(b);if(b.contains(mem))slide(0);
 const inn=fade(b,{opacity:0,transform:'translateY(22px)'},{opacity:1,transform:'none'},800);await inn.finished;inn.cancel();busy=false}
 document.querySelectorAll('.next').forEach(x=>x.onclick=turn);
 
+function party(){[0,700,1500,2400].forEach(t=>setTimeout(()=>{confetti(90);burst(70)},t))}
+function burst(n){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;for(let i=0;i<n;i++){const c=document.createElement('i');
+const x=(Math.random()-.5)*innerWidth*1.2,y=-(Math.random()*.55+.1)*innerHeight;
+c.style.cssText=`position:fixed;left:50%;top:65%;width:${6+Math.random()*7}px;height:${8+Math.random()*10}px;z-index:8;pointer-events:none;background:${['#e4868f','#f2b880','#6e2338','#d4a83f','#8fb9a8'][i%5]};border-radius:${i%3?2:50}%`;
+B.append(c);c.animate([{transform:'none',opacity:1},{transform:`translate(${x}px,${y}px) rotate(${Math.random()*540}deg)`,opacity:1,offset:.4},{transform:`translate(${x*1.2}px,${innerHeight*.5}px) rotate(900deg)`,opacity:0}],{duration:2200+Math.random()*1200,easing:'ease-out'}).onfinish=()=>c.remove()}}
 function confetti(n){for(let i=0;i<n;i++){const c=document.createElement('i');c.className='c';
 c.style.cssText=`left:${Math.random()*100}vw;background:${['#d9a2a0','#edc6a8','#6e2338','#c9a15f'][i%4]};animation-delay:${Math.random()}s`;
 B.append(c);setTimeout(()=>c.remove(),5000)}}
@@ -185,6 +217,22 @@ const el=e.target,now=Date.now(),slow=el.matches('#wishes p,#quiet p,#end p');
 if(now-last>1500)q=0;const d=slow?q++*900:0;last=now;
 setTimeout(()=>{el.classList.add('on');if(el.matches('.big'))confetti(50);
 const c=el.closest('.ch');if(c&&el===[...c.querySelectorAll('.r:not(#wish)')].pop())setTimeout(()=>show(c.querySelector('.next')),1200)},d);io.unobserve(el)}),{rootMargin:'0px 0px -8% 0px',threshold:0});
+const mem=$('#memories'),slides=[...mem.querySelectorAll('h2,figure,p.hand')];
+const holder=mem.querySelector('.next');slides.forEach(s=>{s.classList.remove('r');s.classList.add('slide');mem.insertBefore(s,holder)});
+mem.querySelector('.duo').remove();
+let at=0,tick;
+const moves=[{translate:'60px 0'},{scale:'.88'},{translate:'0 50px'},{translate:'-60px 0'},{scale:'1.1'}];
+function slide(i){clearTimeout(tick);at=i;slides.forEach((s,j)=>s.classList.toggle('cur',j===i));
+slides[i].animate([{opacity:0,filter:'blur(8px)',...moves[i%moves.length]},{opacity:1,filter:'blur(0)',translate:'0 0',scale:'1'}],{duration:900,easing:'cubic-bezier(.2,.7,.2,1)'});
+if(i<slides.length-1)tick=setTimeout(()=>slide(i+1),4200);else setTimeout(()=>show(holder),1500)}
+mem.onclick=e=>{if(!e.target.closest('button')&&at<slides.length-1)slide(at+1)};
+
+function fit(c){const L=c.querySelector('.letter'),S=c.querySelector('section:not(#memories):not(#cake)');
+const over=()=>c.scrollHeight>innerHeight+1;
+if(L){let f=21;L.style.fontSize=f+'px';while(over()&&f>14)L.style.fontSize=(f-=.5)+'px';if(over())L.style.fontSize='17px'}
+else if(S){let z=1;S.style.zoom=1;while(over()&&z>.7)S.style.zoom=(z-=.03)}}
+addEventListener('resize',()=>fit(ch[now_]));
+
 document.querySelectorAll('.r:not(#wish)').forEach(e=>io.observe(e));
 
 const stage=$('#stage'),F=[[222,100],[241,120],[265,77],[320,138],[344,64],[392,93],[434,67],[454,131],[503,84],[528,100]];
@@ -234,7 +282,7 @@ move($('#cuts'),[{opacity:1},{opacity:0}],900);
 w.style.filter='drop-shadow(-5px 8px 7px #4a2f2566)';
 await move(w,[{transform:'none'},{transform:'translate(4.5%,6%)'}],2600);await wait(700);
 move(w,[{transform:'translate(4.5%,6%)',opacity:1},{transform:'translate(5%,-3%)',opacity:1,offset:.4},{transform:'translate(9%,30%) scale(.93)',opacity:0}],2200);
-await wait(1000);$('#slice').classList.add('show');await wait(2200);confetti(26);$('#wish').classList.add('on');
+await wait(1000);$('#slice').classList.add('show');await wait(2200);party();$('#wish').classList.add('on');
 await wait(3000);const x=$('#cake .next');show(x);x.scrollIntoView({behavior:'smooth',block:'nearest'})}
 stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);if(phase===1)startBlow();
 if(phase===3){y0=e.clientY;base=p;target=p;glide()}};
