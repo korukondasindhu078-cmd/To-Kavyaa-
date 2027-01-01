@@ -24,7 +24,10 @@ section{padding:14vh 22px;max-width:620px;margin:auto}
 #name{font-style:normal;font-size:clamp(3.6rem,18vw,7rem);font-weight:600;color:var(--wine);letter-spacing:.04em}
 #hb{font:700 2.6rem Caveat,cursive;color:var(--wine);transition-delay:1.2s;display:block;opacity:0}
 .on #hb{opacity:1;transition:opacity 1.2s 1.2s}
-#down{position:absolute;bottom:24px;font:1.3rem Caveat,cursive;opacity:0;transition:opacity 1s}#down.on{opacity:.7}
+.ch{min-height:100vh;min-height:100svh;align-content:center;padding-bottom:env(safe-area-inset-bottom)}.ch[hidden]{display:none!important}.ch:focus{outline:0}
+.next{display:block;width:max-content;max-width:calc(100% - 32px);min-height:54px;margin:44px auto 8px;padding:10px 32px;font:700 1.65rem Caveat,cursive;color:var(--paper);background:var(--wine);border:1px solid #fff6;outline:1px solid var(--rose);outline-offset:4px;border-radius:40px;box-shadow:0 10px 24px #6e233840;cursor:pointer;touch-action:manipulation;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .9s,transform .9s,visibility .9s}
+.next.on{opacity:1;visibility:visible;transform:none}.next:active{transform:scale(.97)}.next:focus-visible{outline:3px solid var(--wine)}
+#intro>.next{position:absolute;left:0;right:0;bottom:calc(28px + env(safe-area-inset-bottom));margin:auto}
 #wishes p{margin:1.3em 0;font-style:italic;font-size:1.65rem}#wishes p:first-child{font:700 2.6rem/1.15 Caveat,cursive;color:var(--wine);margin-bottom:1.5em}
 h2{font:700 2.1rem/1.2 Caveat,cursive;color:var(--wine);margin-bottom:50px}
 figure{background:#fffdf8;padding:10px 10px 14px;box-shadow:0 12px 26px #4a2f2530;margin:0 auto 64px;position:relative;width:92%}
@@ -76,15 +79,16 @@ figure:before{content:"";position:absolute;width:86px;height:24px;background:#ed
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}}
 </style>
 </head>
-<body class="lock">
-<section id="intro">
+<body>
+<section id="intro" class="ch">
 <div>Well... someone deserves a little extra attention today.</div>
 <div>Someone who made these college years a lot more interesting.</div>
 <div>And someone who has tolerated the two of us for quite a while now. 😂</div>
 <div id="name">KAVYAA.<span id="hb">HAPPY BIRTHDAY! ❤️</span></div>
-<span id="down">scroll gently ↓</span>
+<button type="button" class="next">Open your wishes 🎀</button>
 </section>
 
+<div class="ch" hidden>
 <section id="wishes">
 <p class="r">Happy Birthday, Kavyaa! 🎀</p>
 <p class="r">May this new chapter bring you happiness.</p>
@@ -92,35 +96,32 @@ figure:before{content:"";position:absolute;width:86px;height:24px;background:#ed
 <p class="r">More beautiful beginnings.</p>
 <p class="r">More reasons to smile.</p>
 <p class="r">And everything you've been quietly hoping for.</p>
+<button type="button" class="next">Relive our memories 📸</button>
 </section>
+</div>
 
+<div class="ch" hidden>
 <section id="memories">
 <h2 class="r">Some people make college a little less boring. You're definitely one of them. 😂❤️</h2>
 <figure class="r l"><img src="photos/fest1.jpg" alt="First-year college fest"><figcaption>Our very first college fest together. Look how far we've come! 🫶🏻</figcaption></figure>
-<figure class="r rt s"><img src="photos/classroom.jpg" alt="Two friends in a classroom" loading="lazy"><figcaption>Proof that we can stand still and behave.</figcaption></figure>
-<figure class="r wide"><img src="photos/puppies.jpg" alt="Three friends with puppy filters" loading="lazy"><figcaption>Attendance: three puppies, all present. 🐶</figcaption></figure>
+<figure class="r rt s"><img src="photos/classroom.jpg" width="900" height="1200" alt="Two friends in a classroom" loading="lazy"><figcaption>Proof that we can stand still and behave.</figcaption></figure>
+<figure class="r wide"><img src="photos/puppies.jpg" width="1200" height="675" alt="Three friends with puppy filters" loading="lazy"><figcaption>Attendance: three puppies, all present. 🐶</figcaption></figure>
 <div class="duo">
-<figure class="r l"><img src="photos/vibes.jpg" alt="Selfie with sunglasses filter" loading="lazy"><figcaption>Too cool for class. 😎</figcaption></figure>
-<figure class="r rt"><img src="photos/hearts.jpg" alt="Selfie with pink hearts" loading="lazy"><figcaption>Two smiles, one frame. 💕</figcaption></figure>
+<figure class="r l"><img src="photos/vibes.jpg" width="1200" height="675" alt="Selfie with sunglasses filter" loading="lazy"><figcaption>Too cool for class. 😎</figcaption></figure>
+<figure class="r rt"><img src="photos/hearts.jpg" width="1200" height="675" alt="Selfie with pink hearts" loading="lazy"><figcaption>Two smiles, one frame. 💕</figcaption></figure>
 </div>
-<figure class="r rt"><img src="photos/certificate.jpg" alt="Receiving certificates" loading="lazy"><figcaption>Proof that we can be productive too.. 📜</figcaption></figure>
-<figure class="r l"><img src="photos/spidey.jpg" alt="Three friends with spider masks" loading="lazy"><figcaption>Identities protected. Friendship exposed. 🕷️</figcaption></figure>
-<figure class="r wide"><img src="photos/fest2.jpg" alt="Second-year college fest" loading="lazy"><figcaption>Second year fest — another day, another set of memories. 💗</figcaption></figure>
-<figure class="r rt s"><img src="photos/fest2-selfie.jpg" alt="Selfie at the fest" loading="lazy"><figcaption>Of course there had to be a selfie.</figcaption></figure>
-<figure class="r l"><img src="photos/birthday.jpg" alt="Birthday celebration" loading="lazy"><figcaption>A little birthday celebration with my favourite people. 🥹❤️</figcaption></figure>
-<figure class="r" id="beach"><img src="photos/beach.jpg" alt="Three friends facing the sea" loading="lazy"><figcaption>And just yesterday... one more memory to add to the collection. 🌊<small>Three of us, the sea, and a day worth remembering.</small></figcaption></figure>
+<figure class="r rt"><img src="photos/certificate.jpg" width="1200" height="900" alt="Receiving certificates" loading="lazy"><figcaption>Proof that we can be productive too.. 📜</figcaption></figure>
+<figure class="r l"><img src="photos/spidey.jpg" width="1200" height="675" alt="Three friends with spider masks" loading="lazy"><figcaption>Identities protected. Friendship exposed. 🕷️</figcaption></figure>
+<figure class="r wide"><img src="photos/fest2.jpg" width="1200" height="900" alt="Second-year college fest" loading="lazy"><figcaption>Second year fest — another day, another set of memories. 💗</figcaption></figure>
+<figure class="r rt s"><img src="photos/fest2-selfie.jpg" width="675" height="1200" alt="Selfie at the fest" loading="lazy"><figcaption>Of course there had to be a selfie.</figcaption></figure>
+<figure class="r l"><img src="photos/birthday.jpg" width="1200" height="675" alt="Birthday celebration" loading="lazy"><figcaption>A little birthday celebration with my favourite people. 🥹❤️</figcaption></figure>
+<figure class="r" id="beach"><img src="photos/beach.jpg" width="900" height="1200" alt="Three friends facing the sea" loading="lazy"><figcaption>And just yesterday... one more memory to add to the collection. 🌊<small>Three of us, the sea, and a day worth remembering.</small></figcaption></figure>
 <p class="r hand" style="font-size:1.9rem;color:var(--wine)">And we're not done making memories yet. ❤️</p>
+<button type="button" class="next">Time for your cake 🎂</button>
 </section>
+</div>
 
-<section id="quiet"><p class="r">And before this little birthday surprise comes to an end...</p><p class="r">We both wanted to tell you a few things. So here's a little something from each of us. ❤️</p></section>
-
-<h3 class="r from">A little something from Sindhu ❤️</h3>
-<article class="letter r" id="sindhu"><p>Happiest Birthday, Kavyaaa! ❤️🎂🫂</p><p>First of all, Happiest Birthday Kavyaaa! ❤️🥳</p><p>Ee year neeku chala manchi things jaragaali, nuvvu anukunnavi anni avvaali, and nuvvu eppati nundo wait chesthunna things anni nee life lo jaragaali ani korukuntunna. Chala happy ga undali, healthy ga undali, and life lo inka chala manchi moments experience cheyyali. 🫶🏻✨</p><p>And honestly, nee patience ki nenu konnisarlu shock avuthunta. 😂 Nuvvu konni situations lo entha patience ga untavo chusthe, nenu aithe assalu ala undalenu anipisthundi. But okati gurthupettuko, andari gurinchi alochinche mundu nee gurinchi kuda alochinchuko. Nee happiness kosam nuvvu compromise avvaku. Evaru em anukunna, nee value nuvvu eppudu marchipoku. ❤️</p><p>Also, ippudu nuvvu finally happy ga undadam, neeku nachinattu things jaragadam chusthunte naku chala happy ga undi. Nuvvu happy ga unte chalu, naku kuda happy ga anipisthundi. Ilane undali meeriddaru, inka chala happy moments share chesukovali. 🥹❤️</p><p>Life lo anni manam anukunnattu jaragavu kada. Konni rojulu baaguntayi, konni rojulu assalu baagovu. But alanti days vachinappudu nee meeda nuvvu confidence lose avvaku. Oka bad day valla nee gurinchi nuvvu takkuva ga anukoku. Evaru em cheppina nee worth ento neeku teliyali. So please, eppudu ninnu nuvvu takkuva chesukoku. 🌷</p><p>And mana gurinchi cheppalante, first year lo manam ela ee trio ayyamo ippatiki naaku teliyadu. 😂 But honestly, ala jariginduku I'm really glad. Random college days, mana silly filters, enni pictures teesukunnamo, unnecessary ga navvukovadam, weird moments... asalu enni unnayo! 😂❤️ Ivanni gurthochinappudalla automatic ga smile vasthundi.</p><p>Inka chala unnayi manaki. So ippude emotional aipoyi goodbye cheppese plans em vaddu. 😂 Inka chala stupid pictures teeyali, okarikokaram irritate chesukovali, kalisi navvukovali and obviously inka chala memories create chesukovali.</p><p>Ee year neeku anni manchi things jaragaali ani genuinely korukuntunna. Nee plans anni workout avvali, nuvvu anukunnavi achieve cheyyali, and eppudu ilane happy ga navvuthu undali. Take care of yourself too, okay? ❤️</p><p>Have the best birthday Kavyaaa! Eeroju full enjoy cheyyi and don't forget how special you are to us. 🎀🥹</p><p>Lots and lots of loveee! 🫶🏻❤️</p></article>
-<h3 class="r from">And now, a little something from Prasanna ❤️</h3>
-<article class="letter r" id="prasanna"><p>Happy Birthday Kavyaaa! ❤️🎂🫂</p><p>May your life be filled with many more beautiful chapters. May everything you wish for come true, and may all your hard work bring you the best results. I hope life surprises you with endless happiness, beautiful moments and wonderful memories. You deserve all the good things in life! 🥹❤️✨🧿</p><p>Engineering lo oka beautiful part entante meeriddaru naaku dorakadam. Appude 3 years aipoyaya anipistundi. Inka one year undi ante ne bayam vestundi. Aa tarvatha evaru ekkada untamo teliyadu. 🥺❤️‍🩹</p><p>Mana madhya enni differences vachina, enni misunderstandings vachina ventane matladukoni solve chesukoni malli normal aipoyam. Eppatiki ilane undali. Em ayina sare mana madhya ekkuva rojulu misunderstandings undakudadhu. Edaina unte appude matladukoni solve chesukundham. ❤️🫂</p><p>Ee 4 years ani kakunda, tarvatha kuda mana bond ilane continue avvali ani korukuntunna. ♾️🧿</p><p>Life lo chala face chesav, chala badha kuda paddav. Kani ippudu nee life motham change avvadam chusi I'm genuinely happy. Inka mundu kuda nee life lo ilanti happy days enno ravali. 🥹❤️</p><p>Manam kalisi spend chesina moments, create chesina memories anni eppatiki special ga untayi. Future lo entha busy ayina, entha dooram unna mana friendship lo matram aa closeness eppatiki change avvakudadhu. Eppatilage anni share chesukuntu, okariki okaram support ga undali. 🫶🏻❤️</p><p>Konni relationships ela start avutayo manaki teliyadu, kani avi mana life lo entha important aipothayo kuda manam expect cheyalem. 🥺💗</p><p>Ee 3 years lo enno memories, enno fights, enno navvulu, enno silly moments... ivanni taluchukunte teliyakundane smile vastundi. Nenu konni vishayallo chala emotional aipothanu, mee iddari vishayamlo kuda anthe. Konchem ignore chesinattu anipinchina edchestanu, control chesukolenu. 🥹</p><p>Meeriddaru first day nundi ippati varaku nannu chusukunna vidhanam, chupinchina care chala special. Aa vishayamlo matram nenu chala lucky anipistundi. Meeriddaru naaku dorakadam nijanga one of the best things in my engineering life. ❤️‍🩹🫂🧿</p><p>Aa one year tarvatha manam ekkada untamo, entha busy aipothamo teliyadu. Kani okati matram korukuntunna, mana lives change aina mana madhya unna bond matram change avvakudadhu. ♾️❤️</p><p>Inka chala memories create chesukovali, chala enjoy cheyyali. Enni years ayina mana friendship lo ee craziness, care matram taggakudadhu. 🤭🫶🏻💗</p><p>Once again, Happy Birthday Bangarammm! 🎂❤️
-Love you! 🫂🥹✨🧿</p></article>
-<p class="r" id="both">Different ways of saying it, but the same feeling — we're really glad we have you. ❤️</p>
-
+<div class="ch" hidden>
 <section id="cake">
 <div id="stage" role="button" tabindex="0" aria-label="Birthday cake: blow out the candles, then slide down to cut it">
 <img id="c5" src="photos/cake5.jpg" alt="">
@@ -132,14 +133,30 @@ Love you! 🫂🥹✨🧿</p></article>
 <p id="hint" aria-live="polite">Close your eyes and make a wish, Kavyaa! ❤️</p>
 <button id="go" type="button">I’ve made my wish</button>
 <p id="wish" class="r"><b>Happy Birthday, Kavyaa! ❤️</b>May every little thing you just wished for find its way to you. ✨</p>
+<button type="button" class="next">Read our letters 💌</button>
 </section>
+</div>
 
+<div class="ch" hidden>
+<section id="quiet"><p class="r">And before this little birthday surprise comes to an end...</p><p class="r">We both wanted to tell you a few things. So here's a little something from each of us. ❤️</p></section>
+
+<h3 class="r from">A little something from Sindhu ❤️</h3>
+<article class="letter r" id="sindhu"><p>Happiest Birthday, Kavyaaa! ❤️🎂🫂</p><p>First of all, Happiest Birthday Kavyaaa! ❤️🥳</p><p>Ee year neeku chala manchi things jaragaali, nuvvu anukunnavi anni avvaali, and nuvvu eppati nundo wait chesthunna things anni nee life lo jaragaali ani korukuntunna. Chala happy ga undali, healthy ga undali, and life lo inka chala manchi moments experience cheyyali. 🫶🏻✨</p><p>And honestly, nee patience ki nenu konnisarlu shock avuthunta. 😂 Nuvvu konni situations lo entha patience ga untavo chusthe, nenu aithe assalu ala undalenu anipisthundi. But okati gurthupettuko, andari gurinchi alochinche mundu nee gurinchi kuda alochinchuko. Nee happiness kosam nuvvu compromise avvaku. Evaru em anukunna, nee value nuvvu eppudu marchipoku. ❤️</p><p>Also, ippudu nuvvu finally happy ga undadam, neeku nachinattu things jaragadam chusthunte naku chala happy ga undi. Nuvvu happy ga unte chalu, naku kuda happy ga anipisthundi. Ilane undali meeriddaru, inka chala happy moments share chesukovali. 🥹❤️</p><p>Life lo anni manam anukunnattu jaragavu kada. Konni rojulu baaguntayi, konni rojulu assalu baagovu. But alanti days vachinappudu nee meeda nuvvu confidence lose avvaku. Oka bad day valla nee gurinchi nuvvu takkuva ga anukoku. Evaru em cheppina nee worth ento neeku teliyali. So please, eppudu ninnu nuvvu takkuva chesukoku. 🌷</p><p>And mana gurinchi cheppalante, first year lo manam ela ee trio ayyamo ippatiki naaku teliyadu. 😂 But honestly, ala jariginduku I'm really glad. Random college days, mana silly filters, enni pictures teesukunnamo, unnecessary ga navvukovadam, weird moments... asalu enni unnayo! 😂❤️ Ivanni gurthochinappudalla automatic ga smile vasthundi.</p><p>Inka chala unnayi manaki. So ippude emotional aipoyi goodbye cheppese plans em vaddu. 😂 Inka chala stupid pictures teeyali, okarikokaram irritate chesukovali, kalisi navvukovali and obviously inka chala memories create chesukovali.</p><p>Ee year neeku anni manchi things jaragaali ani genuinely korukuntunna. Nee plans anni workout avvali, nuvvu anukunnavi achieve cheyyali, and eppudu ilane happy ga navvuthu undali. Take care of yourself too, okay? ❤️</p><p>Have the best birthday Kavyaaa! Eeroju full enjoy cheyyi and don't forget how special you are to us. 🎀🥹</p><p>Lots and lots of loveee! 🫶🏻❤️</p></article>
+<h3 class="r from">And now, a little something from Prasanna ❤️</h3>
+<article class="letter r" id="prasanna"><p>Happy Birthday Kavyaaa! ❤️🎂🫂</p><p>May your life be filled with many more beautiful chapters. May everything you wish for come true, and may all your hard work bring you the best results. I hope life surprises you with endless happiness, beautiful moments and wonderful memories. You deserve all the good things in life! 🥹❤️✨🧿</p><p>Engineering lo oka beautiful part entante meeriddaru naaku dorakadam. Appude 3 years aipoyaya anipistundi. Inka one year undi ante ne bayam vestundi. Aa tarvatha evaru ekkada untamo teliyadu. 🥺❤️‍🩹</p><p>Mana madhya enni differences vachina, enni misunderstandings vachina ventane matladukoni solve chesukoni malli normal aipoyam. Eppatiki ilane undali. Em ayina sare mana madhya ekkuva rojulu misunderstandings undakudadhu. Edaina unte appude matladukoni solve chesukundham. ❤️🫂</p><p>Ee 4 years ani kakunda, tarvatha kuda mana bond ilane continue avvali ani korukuntunna. ♾️🧿</p><p>Life lo chala face chesav, chala badha kuda paddav. Kani ippudu nee life motham change avvadam chusi I'm genuinely happy. Inka mundu kuda nee life lo ilanti happy days enno ravali. 🥹❤️</p><p>Manam kalisi spend chesina moments, create chesina memories anni eppatiki special ga untayi. Future lo entha busy ayina, entha dooram unna mana friendship lo matram aa closeness eppatiki change avvakudadhu. Eppatilage anni share chesukuntu, okariki okaram support ga undali. 🫶🏻❤️</p><p>Konni relationships ela start avutayo manaki teliyadu, kani avi mana life lo entha important aipothayo kuda manam expect cheyalem. 🥺💗</p><p>Ee 3 years lo enno memories, enno fights, enno navvulu, enno silly moments... ivanni taluchukunte teliyakundane smile vastundi. Nenu konni vishayallo chala emotional aipothanu, mee iddari vishayamlo kuda anthe. Konchem ignore chesinattu anipinchina edchestanu, control chesukolenu. 🥹</p><p>Meeriddaru first day nundi ippati varaku nannu chusukunna vidhanam, chupinchina care chala special. Aa vishayamlo matram nenu chala lucky anipistundi. Meeriddaru naaku dorakadam nijanga one of the best things in my engineering life. ❤️‍🩹🫂🧿</p><p>Aa one year tarvatha manam ekkada untamo, entha busy aipothamo teliyadu. Kani okati matram korukuntunna, mana lives change aina mana madhya unna bond matram change avvakudadhu. ♾️❤️</p><p>Inka chala memories create chesukovali, chala enjoy cheyyali. Enni years ayina mana friendship lo ee craziness, care matram taggakudadhu. 🤭🫶🏻💗</p><p>Once again, Happy Birthday Bangarammm! 🎂❤️
+Love you! 🫂🥹✨🧿</p></article>
+<p class="r" id="both">Different ways of saying it, but the same feeling — we're really glad we have you. ❤️</p>
+<button type="button" class="next">One last wish ✨</button>
+</div>
+
+<div class="ch" hidden>
 <section id="end">
 <p class="r">Keep smiling.</p><p class="r">Keep growing.</p><p class="r">Keep choosing the things that make you happy.</p><p class="r">And never forget how loved you are.</p>
 <p class="r" style="margin-top:2em">College gave us a lot of things, but meeting you two is definitely one of my favourites.</p>
 <p class="r">Here's to more years of friendship, more stupid pictures and more memories. ❤️</p>
 <p class="r big">HAPPY BIRTHDAY, KAVYAA! 🎀</p>
 </section>
+</div>
 
 <script>
 const $=s=>document.querySelector(s),B=document.body;
@@ -147,7 +164,16 @@ history.scrollRestoration='manual';scrollTo(0,0);
 const lines=document.querySelectorAll('#intro>div');
 [[0,600,4000],[1,4400,7600],[2,8000,11600],[3,12600]].forEach(([i,a,b])=>{
 setTimeout(()=>lines[i].classList.add('on'),a);if(b)setTimeout(()=>lines[i].classList.remove('on'),b)});
-setTimeout(()=>{B.classList.remove('lock');$('#down').classList.add('on')},15500);
+setTimeout(()=>show($('#intro .next')),15000);
+
+const ch=[...document.querySelectorAll('.ch')],show=b=>b&&b.classList.add('on');
+let now_=0,busy=false;
+const fade=(el,from,to,ms)=>el.animate([from,to],{duration:matchMedia('(prefers-reduced-motion:reduce)').matches?1:ms,easing:'ease',fill:'both'});
+async function turn(){if(busy)return;busy=true;const a=ch[now_],b=ch[now_+1];
+const out=fade(a,{opacity:1,transform:'none'},{opacity:0,transform:'translateY(-16px)'},500);await out.finished;
+a.hidden=true;out.cancel();b.hidden=false;now_++;q=0;scrollTo(0,0);b.tabIndex=-1;b.focus({preventScroll:true});
+const inn=fade(b,{opacity:0,transform:'translateY(22px)'},{opacity:1,transform:'none'},800);await inn.finished;inn.cancel();busy=false}
+document.querySelectorAll('.next').forEach(x=>x.onclick=turn);
 
 function confetti(n){for(let i=0;i<n;i++){const c=document.createElement('i');c.className='c';
 c.style.cssText=`left:${Math.random()*100}vw;background:${['#d9a2a0','#edc6a8','#6e2338','#c9a15f'][i%4]};animation-delay:${Math.random()}s`;
@@ -157,7 +183,8 @@ let q=0,last=0;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;
 const el=e.target,now=Date.now(),slow=el.matches('#wishes p,#quiet p,#end p');
 if(now-last>1500)q=0;const d=slow?q++*900:0;last=now;
-setTimeout(()=>{el.classList.add('on');if(el.matches('.big'))confetti(50)},d);io.unobserve(el)}),{rootMargin:'0px 0px -8% 0px',threshold:0});
+setTimeout(()=>{el.classList.add('on');if(el.matches('.big'))confetti(50);
+const c=el.closest('.ch');if(c&&el===[...c.querySelectorAll('.r:not(#wish)')].pop())setTimeout(()=>show(c.querySelector('.next')),1200)},d);io.unobserve(el)}),{rootMargin:'0px 0px -8% 0px',threshold:0});
 document.querySelectorAll('.r:not(#wish)').forEach(e=>io.observe(e));
 
 const stage=$('#stage'),F=[[222,100],[241,120],[265,77],[320,138],[344,64],[392,93],[434,67],[454,131],[503,84],[528,100]];
@@ -207,7 +234,8 @@ move($('#cuts'),[{opacity:1},{opacity:0}],900);
 w.style.filter='drop-shadow(-5px 8px 7px #4a2f2566)';
 await move(w,[{transform:'none'},{transform:'translate(4.5%,6%)'}],2600);await wait(700);
 move(w,[{transform:'translate(4.5%,6%)',opacity:1},{transform:'translate(5%,-3%)',opacity:1,offset:.4},{transform:'translate(9%,30%) scale(.93)',opacity:0}],2200);
-await wait(1000);$('#slice').classList.add('show');await wait(2200);confetti(26);$('#wish').classList.add('on')}
+await wait(1000);$('#slice').classList.add('show');await wait(2200);confetti(26);$('#wish').classList.add('on');
+await wait(3000);const x=$('#cake .next');show(x);x.scrollIntoView({behavior:'smooth',block:'nearest'})}
 stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);if(phase===1)startBlow();
 if(phase===3){y0=e.clientY;base=p;target=p;glide()}};
 stage.onpointermove=e=>{if(phase===3&&y0!==null)target=Math.max(target,Math.min(1,base+(e.clientY-y0)/(stage.clientHeight*.5)))};
